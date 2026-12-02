@@ -1,0 +1,53 @@
+.form-container{
+  width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.1);
+}
+h2{
+  text-align: center;
+  color: #0d6efd;
+  margin-bottom: 20px;
+}
+label{
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+input{
+  width: 100%;
+  padding: 12px;
+  border:1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+input:focus{
+  border-color: #0d6efd;
+  outline: none;
+}
+.save{
+  width: 100%;
+  margin-top: 25px;
+  background: #0d6efd;
+  color: white;
+  border: 12px;
+  padding: 12px;
+  border-radius: 8px;
+}
+.save:hover{
+  background: #084298;
+}
+.cancel{
+  width:100%;
+  margin-top:10px;
+  background: #6c757d;
+  color: white;
+  border:none;
+  padding:12px;
+  border-radius: 8px;
+}
+.cancel:hover{
+  background: #5a6268;
+}

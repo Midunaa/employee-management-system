@@ -1,0 +1,25 @@
+<div class="login">
+  <div class="login-card">
+    <h1>Employee Management</h1>
+    <h2>Login</h2>
+
+    <div class="error" *ngIf="error">{{error}}</div>
+    <form [formGroup]="form" (ngSubmit)="login()">
+      <label>Username</label>
+      <input formControlName="username">
+      <small class="un" *ngIf="form.controls.username.touched && form.controls.username.invalid">
+        Username is required
+      </small>
+      <br/>
+      <br/>
+      <label>Password</label>
+      <input type="password" formControlName="password">
+      <small class="pd" *ngIf="form.controls.password.touched && form.controls.password.invalid">
+        Password is required
+      </small>
+
+      <button type="submit">Login</button>
+    </form>
+<!--    <p>Demo: admin / admin123</p>-->
+  </div>
+</div>

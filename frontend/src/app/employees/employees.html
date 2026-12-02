@@ -1,0 +1,54 @@
+<div class="container">
+
+      <h1>Employee Management System</h1>
+      <p class="subtitle">Manage Employees Efficiently</p>
+
+      <div class="top-bar">
+        <div class="left-buttons">
+          <button class="add-btn" routerLink="/add">AddEmployee</button>
+        </div>
+        <div class="search-box" style="display: flex; gap:12px;">
+          <input type="text" placeholder="search by name or department"
+                 [(ngModel)]="search">
+          <p>Total employees: {{employees.length}}</p>
+          <button class="search-btn" (click)="searchEmployees()">Search</button>
+          <button class="clear-btn" (click)="clearSearch()">Clear</button>
+          <button class="logout-btn" (click)="logout()">Logout</button>
+        </div>
+      </div>
+
+  <table>
+    <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Department</th>
+      <th>Salary</th>
+      <th>Experience</th>
+      <th>Actions</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr *ngFor="let employee of employees">
+      <td>{{employee.id}}</td>
+      <td>{{employee.name}}</td>
+      <td>{{employee.email}}</td>
+      <td>{{employee.department}}</td>
+      <td>{{employee.salary}}</td>
+      <td>{{employee.experience}} years</td>
+      <td>
+        <button class="edit-btn" [routerLink]="['/edit', employee.id]">Edit</button>
+        <button class="delete" (click)="deleteEmployee(employee.id)">Delete</button>
+      </td>
+    </tr>
+
+    <tr *ngIf="!employees || employees.length == 0">
+      <td colspan="7">
+        <h3>No EMployees Found</h3>
+      </td>
+    </tr>
+    </tbody>
+  </table>
+</div>

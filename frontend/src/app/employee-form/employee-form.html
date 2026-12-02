@@ -1,0 +1,27 @@
+<div class="container form-container">
+  <h1>{{id ? 'Edit Employee' : 'Add Employee' }}</h1>
+  <div class="error" *ngIf="error">{{error}}</div>
+  <form [formGroup]="form" (ngSubmit)="save()">
+    <label>Name</label>
+    <input formControlName="name">
+    <small *ngIf="form.controls.name.touched && form.controls.name.invalid">
+      Name is required
+    </small>
+    <label>Email</label>
+    <input formControlName="email">
+    <small *ngIf="form.controls.email.touched && form.controls.email.invalid">
+      Enter a valid email
+    </small>
+    <label>Department</label>
+    <input formControlName="department">
+    <label>Salary</label>
+    <input type="number" formControlName="salary">
+    <label>Experience</label>
+    <input type="number" formControlName="experience">
+
+    <div class="buttons">
+      <button type="submit">Save</button>
+      <a routerLink="/employees" class="secondary">Cancel</a>
+    </div>
+  </form>
+</div>
