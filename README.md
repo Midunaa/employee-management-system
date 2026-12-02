@@ -53,13 +53,13 @@ ng serve
 ![Login Page](images/Login.png)
 
 ### Employee Dashboard
-![Employee Dashboard](images/Employee Dashboard.png)
+![Employee Dashboard](images/EmployeeDashboard.png)
 
 ### Add Employee
-![Add Employee](images/Add Employee.png)
+![Add Employee](images/AddEmployee.png)
 
 ### POSTMAN API response
-![POSTMAN API response](images/POSTMAN API response.png)
+![POSTMAN API response](images/POSTMAN-API-response.png)
 
 ## Author
 Midunaa
